@@ -1,0 +1,46 @@
+# MOD MANAGER BY ARCANGEL1899
+## Proprietary Software License – Free Use
+
+(Free to use, but do not modify, republish, or pass off this program as your own.)
+
+Copyright (c) 2026 Arcangel1899. All rights reserved.
+
+Mod Manager by Arcangel1899 is freeware: free to download and use for personal purposes worldwide, subject to the terms below.
+
+### 1. Permission to Use
+Users are permitted to:
+- Download the official application.
+- Install and use the application free of charge.
+- Use its features for personal purposes.
+
+### 2. Restrictions
+Without prior written permission from Arcangel1899, users are not permitted to:
+- Modify, decompile, or reverse engineer the application.
+- Copy or redistribute the original source code.
+- Upload, publish, or redistribute the application (original or modified) on any website, platform, or service other than the official download page.
+- Rebrand the application or claim authorship of the original project.
+- Sell, sublicense, or commercially redistribute the application.
+- Remove or alter copyright notices and author credits.
+
+### 3. Ownership
+The original source code, design, branding, and original materials created for Mod Manager by Arcangel1899 remain the property of their respective copyright holders.
+
+### 4. Third-Party Components
+Third-party libraries, assets, and services remain subject to their own licenses and terms. This license does not override those rights.
+
+### 5. Not Affiliated
+Mod Manager by Arcangel1899 is an independent project. It is not sponsored by, affiliated with, or endorsed by Mojang Studios, Microsoft, Minecraft, or Fabric.
+
+Minecraft is a trademark of Mojang Studios and Microsoft. Fabric and all other names and trademarks belong to their respective owners.
+
+### 6. Permission Requests
+For permission to modify, redistribute, or commercially use the project, contact the author, Arcangel1899:
+https://www.youtube.com/@Arcangel1899
+
+### 7. Disclaimer
+The application is provided "AS IS", without warranties of any kind, to the extent permitted by applicable law.
+
+---
+
+**Created by Arcangel1899**
+**Free to download. Free to use. Original code protected.**
